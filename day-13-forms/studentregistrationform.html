@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <center><h1><mark>Student Registration Form</mark></h1></center>
+    <fieldset>
+        <legend>
+            <h4>Personal Details</h4>
+        </legend><table>
+            <tr>
+             <td><label>FirstName:</label></td>
+             <td><input type="text"></td>
+            </tr>
+            <tr>
+             <td><label>LastName:</label></td>
+             <td><input type="text"></td>
+            </tr>
+            <tr>
+             <td><label>Email:</label></td>
+             <td><input type="email"></td>
+            </tr>
+            <tr>
+             <td><label>phone Number:</label></td>
+             <td><input type="tel"></td>
+            </tr>
+            <tr>
+             <td><label>DOB:</label></td>
+             <td><input type="date"></td>
+            </tr>
+            <tr>
+             <td><label>Gender:</label></td>
+             <td>
+             <input type="radio" name="Gender"/>Male
+             <input type="radio" name="Gender"/>Female
+             <input type="radio" name="Gender"/>others
+             </td>
+            </tr>
+            </table>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h4>Academic Information</h4>
+            </legend>
+            <table>
+            
+            <tr>
+                <td><label>Select Course:</label></td>
+                <td>
+                <select name="course" id="" >
+                    <option disabled selected>--select a course--</option>
+                    <option value="SQL">SQL</option>
+                    <option value="Python developer">Python developer</option>
+                    <option value="Testing Engineer">Testing Engineer</option>
+                    <option value="Fullstack Developer">Fullstack Developer</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+                <td><label>Skills:</label></td>
+                <td>
+                    <input type="text"
+                    placeholder="select or type a skill"
+                    list="skill"/>
+                    <datalist id="skill">
+                        <option value="SQL">SQL</option>
+                        <option value="java">java</option>
+                          <option value="Python">Python</option>
+                       
+                    </datalist>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Address:</label></td>
+                <td>
+                    <textarea name="" id=""></textarea>
+                </td>
+            </tr>
+            
+            </table>
+       
+
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h4>Login Credentials</h4>
+        </legend>
+        <table>
+            <tr>
+                <td><label>Username:</label></td>
+                <td><input type ="text"/></td>
+            </tr>
+            <tr>
+                <td><label>Password:</label></td>
+                <td><input type ="text"/></td>
+            </tr>
+               <tr>
+                <td><label>Confirm Password:</label></td>
+                <td><input type ="text"/></td>
+            </tr>
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h4>Declaration</h4>
+        </legend>
+        
+            <tr>
+                <td><input type="checkbox"/>I agree to the terms &conditions</td>
+                
+            </tr>
+            <br/>
+            <br/>
+            <tr>
+          
+                <td><button>Register</button></td>
+                <td><input type="reset"/></td>
+           
+            </tr>
+        
+    </fieldset>
+    </form>
+</body>
+</html>

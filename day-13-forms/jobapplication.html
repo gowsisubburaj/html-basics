@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <form>
+        <fieldset>
+        <legend>
+            <h2>Job Application Form</h2>
+        </legend>
+        <table>
+            <tr>
+             <td><label>FirstName:</label></td>
+             <td><input type="text"></td>
+            </tr>
+            <tr>
+             <td><label>LastName:</label></td>
+             <td><input type="text"></td>
+            </tr>
+            <tr>
+             <td><label>Email:</label></td>
+             <td><input type="email"></td>
+            </tr>
+            <tr>
+             <td><label>phone Number:</label></td>
+             <td><input type="tel"></td>
+            </tr>
+            <tr>
+             <td><label>DOB:</label></td>
+             <td><input type="date"></td>
+            </tr>
+            <tr>
+             <td><label>Gender:</label></td>
+             <td>
+             <input type="radio" name="Gender"/>Male
+             <input type="radio" name="Gender"/>Female
+             <input type="radio" name="Gender"/>others
+             </td>
+            </tr>
+            <tr>
+             <td><label>Address:</label></td>
+             <td><textarea name="" id=""></textarea></td>
+            </tr>
+            <tr>
+                <td><label>City:</label></td>
+                <td>
+                <input 
+                name="city names"
+                type="text"
+                placeholder="type or search your city"
+                list = "cities"/>
+                <datalist id="cities">
+                    <option value="Chennai">Chennai</option>
+                    <option value="Salem">Salem</option>
+                    <option value="Kancheepuram">Kancheepuram</option>
+                    <option value="Trichy">Trichy</option>
+                    <option value="Tenkasi">Tenkasi</option>
+                </datalist>
+            </td>
+            </tr>
+             <tr>
+                <td>
+                    <label for="">State:</label>
+                </td>
+                <td>
+                    <input 
+                    name="State names"
+                    type="text"
+                    placeholder="type or search your state"
+                    list="states"/>
+                    <datalist id="states">
+                    <option value="Tamilnadu">Tamilnadu</option>
+                    <option value="Karanataka">Karanataka</option>
+                    <option value="Maharastrsa">Maharastrsa</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Andrapradesh">Andrapradesh</option>
+                    </datalist>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Pincode:</label></td>
+                <td>
+                    <input 
+                    type="text"
+                    name="pincode"
+                    placeholder="enter your pincode"/>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Position applied for:</label></td>
+                <td>
+                    <select name="select position" id="">
+                        <option disabled selected>select your position</option>
+                       <option value="HR">HR</option>
+                       <option value="Manager">Manager</option>
+                       <option value="Admin">Admin</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Upload Resume:</label></td>
+                <td>
+                    <input 
+                    type="file"
+                    placeholder="choose file"/>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Linked Profile:</label></td>
+                <td>
+                    <input type = "text" id=""/>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Available Start Date:</label></td>
+                <td>
+                <input type="date" id=""/>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Expected salary:</label></td>
+                <td><input type="text"/></td>
+            </tr>
+            <tr>
+                <td><label>Willing to Relocate:</label></td>
+                <td>
+                    
+                    <select name="relocate" id="">
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                       </select>
+                        
+                    </datalist>
+                </td>
+            </tr>
+           
+           <br/>
+        </table>
+         <button>Submit Application</button>
+        </fieldset>
+       </form>
+</body>
+</html>
